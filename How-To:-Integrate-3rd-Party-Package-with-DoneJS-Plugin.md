@@ -1,4 +1,4 @@
-**Note**: These are old steps from before the plugin generator was updated to include the plugins needed for Steal to work, so you can skip the part about missing DoneJS dependencies.
+**Note**: These are old steps from before the plugin generator was updated to include the plugins needed for Steal to work, so you can skip the part about missing dependencies.
 
 Before you start, make sure you have the latest DoneJS:
 
